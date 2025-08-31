@@ -1,0 +1,35 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "ApiGatewayApplication",
+            "request": "launch",
+            "mainClass": "com.khainl.ApiGateway.ApiGatewayApplication",
+            "projectName": "ApiGateway"
+        },
+        {
+            "type": "java",
+            "name": "AccountManagementApplication",
+            "request": "launch",
+            "mainClass": "com.khainl.AccountManagement.AccountManagementApplication",
+            "projectName": "AccountManagement"
+        },
+        {
+            "type": "java",
+            "name": "DiscoveryServiceApplication",
+            "request": "launch",
+            "mainClass": "com.khainl.DiscoveryService.DiscoveryServiceApplication",
+            "projectName": "DiscoveryService"
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot-ApiUserServiceApplication<ApiUserService>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.khainl.ApiUserService.ApiUserServiceApplication",
+            "projectName": "ApiUserService",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
